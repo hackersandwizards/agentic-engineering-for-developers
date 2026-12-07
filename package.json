@@ -20,7 +20,7 @@
     "@emotion/react": "11.14.0",
     "@prisma/adapter-better-sqlite3": "7.10.1",
     "@prisma/client": "7.10.1",
-    "@tanstack/react-query": "5.108.5",
+    "@tanstack/react-query": "5.108.6",
     "bcryptjs": "3.0.3",
     "better-sqlite3": "13.2.0",
     "jsonwebtoken": "9.0.3",
