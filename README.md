@@ -39,10 +39,10 @@ seeded superuser. Never reuse it for a real deployment.
 
 ## Check your work
 
-`npm run lint` runs ESLint (Next.js core web vitals and TypeScript rules),
-`npm run typecheck` checks the types with TypeScript 7. `npm run build` builds
-the app, then runs the same TypeScript 7 check. ESLint and Next.js use the
-TypeScript 6 compatibility package for now.
+`npm run lint` runs ESLint (Next.js core web vitals and TypeScript rules).
+`npm run typecheck` generates the Prisma client, then checks the types with
+TypeScript 7. `npm run build` builds the app, then runs the same type check.
+ESLint and Next.js use the TypeScript 6 compatibility package for now.
 `package.json` pins every dependency to an exact version.
 
 ## Where things are

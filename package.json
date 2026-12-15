@@ -9,6 +9,7 @@
     "build": "next build && npm run typecheck",
     "start": "next start",
     "lint": "eslint",
+    "pretypecheck": "prisma generate",
     "typecheck": "node ./node_modules/typescript-native/bin/tsc --noEmit",
     "db:migrate": "prisma migrate dev",
     "db:seed": "tsx prisma/seed.ts",
