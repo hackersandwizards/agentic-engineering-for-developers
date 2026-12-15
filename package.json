@@ -34,7 +34,7 @@
   "devDependencies": {
     "@types/jsonwebtoken": "9.0.10",
     "@types/node": "26.6.12",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "dotenv": "18.0.10",
     "eslint": "10.17.0",
@@ -51,7 +51,7 @@
   "overrides": {
     "eslint": "$eslint",
     "@prisma/config": {
-      "effect": "3.22.5"
+      "effect": "3.22.6"
     }
   }
 }
